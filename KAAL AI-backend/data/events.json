@@ -1,0 +1,27 @@
+{
+  "upcoming_events": [
+    {
+      "id": "evt_101",
+      "title": "Sunday Gita Satsang",
+      "date": "2024-05-12",
+      "time": "18:00 IST",
+      "location": "Virtual (Zoom)",
+      "description": "A group discussion on Chapter 2: The Yoga of Knowledge.",
+      "registration_link": "https://example.com/register/satsang"
+    },
+    {
+      "id": "evt_102",
+      "title": "KAAL AI Community Meetup",
+      "date": "2024-06-01",
+      "time": "10:00 IST",
+      "location": "New Delhi / Hybrid",
+      "description": "An offline event to discuss the intersection of AI and Ancient Wisdom.",
+      "registration_link": "https://example.com/register/meetup"
+    }
+  ],
+  "featured_workshop": {
+    "title": "Mindfulness & The Gita",
+    "instructor": "Dr. Acharya",
+    "status": "Registration Open"
+  }
+}

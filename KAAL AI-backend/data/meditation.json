@@ -1,0 +1,28 @@
+{
+  "sessions": [
+    {
+      "id": "med_001",
+      "title": "Inner Peace Breathwork",
+      "duration": "5 Minutes",
+      "theme": "Peace",
+      "description": "A quick guided session to center your mind using rhythmic breathing.",
+      "audio_url": "https://example.com/audio/peace.mp3"
+    },
+    {
+      "id": "med_002",
+      "title": "Overcoming Fear",
+      "duration": "10 Minutes",
+      "theme": "Fear",
+      "description": "Deeply rooted in Gita wisdom, this session helps you detach from results.",
+      "audio_url": "https://example.com/audio/fear_release.mp3"
+    },
+    {
+      "id": "med_003",
+      "title": "Morning Clarity",
+      "duration": "15 Minutes",
+      "theme": "Focus",
+      "description": "Prepare your day with the clarity of a Karma Yogi.",
+      "audio_url": "https://example.com/audio/clarity.mp3"
+    }
+  ]
+}
